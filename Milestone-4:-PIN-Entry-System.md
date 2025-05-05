@@ -1,6 +1,7 @@
 This milestone worked to implement the first layer of two-factor authentication process by enabling secure PIN code entry. We began with a Python script to capture 4 digit pins entered via the 4x4 matrix keypad. 
 
 Here is the initial keypad input code:
+
 ` def main():
     try:
         setup()
