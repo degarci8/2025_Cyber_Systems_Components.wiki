@@ -5,7 +5,7 @@ The Raspberry Pi 4 was configured to work with these devices:
 * 4x4 Matrix Keypad
 * Micro servo motor
 
-Here we have the code to set up the Keypad:
+Here we have the some of the configuration code to set up the Keypad:
 
 ` KEYPAD = [
     ['1','2','3','A'],
