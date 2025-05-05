@@ -10,7 +10,7 @@ Here we have the code to set up the Keypad:
 import RPi.GPIO as GPIO
 import time
 
-# Keypad button layout
+
 KEYPAD = [
     ['1','2','3','A'],
     ['4','5','6','B'],
@@ -18,7 +18,7 @@ KEYPAD = [
     ['*','0','#','D']
 ]
 
-# GPIO pin setup
+GPIO pin setup
 ROW_PINS = [17, 27, 22, 5]    # R1, R2, R3, R4
 COL_PINS = [23, 24, 25, 16]   # C1, C2, C3, C4
 
