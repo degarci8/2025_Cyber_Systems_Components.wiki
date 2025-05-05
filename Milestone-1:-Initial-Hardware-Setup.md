@@ -11,18 +11,18 @@ Here we have the code to set up the Keypad:
 import time `
 
 
-KEYPAD = [
+` KEYPAD = [
     ['1','2','3','A'],
     ['4','5','6','B'],
     ['7','8','9','C'],
     ['*','0','#','D']
-]
+] `
 
-GPIO pin setup
+` GPIO pin setup
 ROW_PINS = [17, 27, 22, 5]    # R1, R2, R3, R4
-COL_PINS = [23, 24, 25, 16]   # C1, C2, C3, C4
+COL_PINS = [23, 24, 25, 16]   # C1, C2, C3, C4 `
 
-def setup():
+` def setup():
     GPIO.setmode(GPIO.BCM)
     
     for row_pin in ROW_PINS:
@@ -41,8 +41,8 @@ def read_keypad():
                 print(f"Key Pressed: {key}")
                 time.sleep(0.3)  # Debounce delay
         GPIO.output(row_pin, GPIO.LOW)
-
-def main():
+ `
+` def main():
     try:
         setup()
         print("Press keys on the keypad (CTRL+C to exit)...")
@@ -55,7 +55,7 @@ def main():
         GPIO.cleanup()
 
 if __name__ == '__main__':
-    main()`
+    main() `
 
 
 Proper GPIO assignments were documented & tested to ensure continuous communication between the Pi and each component. Photos were taken to showcase the hardware assembly and assist with troubleshooting, as we had to put it together multiple times over the past months.
