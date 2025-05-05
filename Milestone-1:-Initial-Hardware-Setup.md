@@ -6,7 +6,8 @@ The Raspberry Pi 4 was configured to work with these devices:
 * Micro servo motor
 
 Here we have the code to set up the Keypad:
-``import RPi.GPIO as GPIO
+
+`import RPi.GPIO as GPIO
 import time
 
 
@@ -54,7 +55,7 @@ def main():
         GPIO.cleanup()
 
 if __name__ == '__main__':
-    main()``
+    main()`
 
 
 Proper GPIO assignments were documented & tested to ensure continuous communication between the Pi and each component. Photos were taken to showcase the hardware assembly and assist with troubleshooting, as we had to put it together multiple times over the past months.
