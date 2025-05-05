@@ -7,8 +7,8 @@ The Raspberry Pi 4 was configured to work with these devices:
 
 Here we have the code to set up the Keypad:
 
-` import RPi.GPIO as GPIO `
-import time
+` import RPi.GPIO as GPIO 
+import time `
 
 
 KEYPAD = [
