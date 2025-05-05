@@ -30,9 +30,9 @@ COL_PINS = [23, 24, 25, 16]   # C1, C2, C3, C4 `
         GPIO.output(row_pin, GPIO.LOW)
 
     for col_pin in COL_PINS:
-        GPIO.setup(col_pin, GPIO.IN, pull_up_down=GPIO.PUD_DOWN)
+        GPIO.setup(col_pin, GPIO.IN, pull_up_down=GPIO.PUD_DOWN) `
 
-def read_keypad():
+` def read_keypad():
     for row_index, row_pin in enumerate(ROW_PINS):
         GPIO.output(row_pin, GPIO.HIGH)
         for col_index, col_pin in enumerate(COL_PINS):
@@ -40,8 +40,8 @@ def read_keypad():
                 key = KEYPAD[row_index][col_index]
                 print(f"Key Pressed: {key}")
                 time.sleep(0.3)  # Debounce delay
-        GPIO.output(row_pin, GPIO.LOW)
- `
+        GPIO.output(row_pin, GPIO.LOW) `
+
 ` def main():
     try:
         setup()
@@ -52,9 +52,9 @@ def read_keypad():
     except KeyboardInterrupt:
         print("\nExiting...")
     finally:
-        GPIO.cleanup()
+        GPIO.cleanup() `
 
-if __name__ == '__main__':
+` if __name__ == '__main__':
     main() `
 
 
