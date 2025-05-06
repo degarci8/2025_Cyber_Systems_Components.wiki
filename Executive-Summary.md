@@ -2,31 +2,25 @@
 The primary goal of this project is to design and implement a cloud-synced two factor authentication system using a Raspberry Pi. The system works to combine both keypad PIN authentication and facial recognition to securely. 
 
 ## Background
-SMEs are disproportionately affected by cyber attacks due to limited resources and less
-sophisticated security systems, highlighting the need for accessible cybersecurity solutions
-designed specifically for this sector.
+Ideally, all organizations would be sure to incorporate a secure access system. Though in the modern world, putting together such systems are often viewed as expensive and difficult. However, with technology's rapid growth, we are able to find a solution in environments that are constrained on resources. This project helps to show how even by just using affordable hardware you can set up a system that is not only robust but also allows cloud-integration.
 
 ## Methodology
-* Data Collection: Gather cyber threat datasets targeting SMEs.
-* Feature Selection: Identify critical features for optimal threat detection and prevention.
-* Model Development: Design, train, and test AI algorithms with a focus on affordability and ease of implementation.
-* Evaluation: Compare SecureAI's performance to traditional systems and other AI-driven solutions for SMEs.
-* Integration: Incorporate the best-performing AI algorithms into SecureAI, optimized for SMEs.
+* Hardware Setup: Assembled a Raspberry Pi 4 with a 4x4 keypad and Pi Camera.
+* Cloud Integration: Synced authorized user data from Google Firestone and logged all access attempt to Google Cloud pub/sub.
+* PIN Verification: Developed a secure keypad entry system with local PIN validation against synced credentials.
+* Facial Recognition: Used OpenCV to compare a live image against stored facial data (part of two factor verification).
+* Testing: Simulated a failure notifications, in theory could add a lockout system, but for project purposes did not.
 
 ## Key Findings
-SecureAI outperforms traditional systems, detecting and mitigating 93% of
-cyber threats in real-time.
-The solution reduces the average response time by 65%, remaining affordable
-and accessible for SMEs.
-SecureAI's adaptive learning capabilities enable quick responses to new
-threats and customization to unique SME cyber risk profiles.
+* The built system successfully granted access only when both PIN and face data matched the records in the cloud.
+* Logs of each attempt, whether successful or denied, were sent to the cloud.
+* The design of the script and cloud connectivity enable easy updates every hour from the user data.
+
 
 ## Recommendations
-* SMEs should adopt AI-driven cybersecurity solutions like SecureAI.
-* Policymakers should encourage the development and adoption of tailored cybersecurity solutions for SMEs.
-* Cybersecurity providers should collaborate with SMEs to better understand their specific needs and challenges.
+* This type of setup is not a bad idea for small organizations. Though, they should consider hybrid cloud-local access systems to improve physical security affordably.
+* A Developer should prioritize modular design for maintainability and system resilience.
+* Future enhancements could include a physical unlock using servo, a lockout reaction if wrong password is entered too many times, and offline function.
 
 ## Conclusion
-Secure AI offers a promising, accessible AI-driven cybersecurity solution designed for
-SMEs, effectively enhancing their overall cyber resilience and protecting their valuable
-digital assets.
+This project demonstrates a practical, secure, and cloud-connected two-factor authentication system using a Raspberry Pi. By integrating facial recognition, PIN entry, and cloud logging, the system provides strong physical access control that is both scalable and accessible—offering a compelling model for small-scale secure infrastructure.
