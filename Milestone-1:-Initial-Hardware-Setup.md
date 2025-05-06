@@ -18,7 +18,8 @@ Here we have the some of the configuration code to set up the Keypad:
 ROW_PINS = [17, 27, 22, 5]    # R1, R2, R3, R4
 COL_PINS = [23, 24, 25, 16]   # C1, C2, C3, C4 `
 
-
+User Story: 
+As a developer, I want to connect and test all hardware components so that the Raspberry Pi can physically support secure access control.
 
 Proper GPIO assignments were documented & tested to ensure continuous communication between the Pi and each component. Photos were taken to showcase the hardware assembly and assist with troubleshooting, as we had to put it together multiple times over the past months.
 
