@@ -1,16 +1,28 @@
-Project Milestones: E.g. Major steps required to complete your project.
-1. Milestone 1 description
-2. Milestone 2 description
-3. Milestone 3 description
-Materials List:
-1. Item 1 (Qty: #)
-2. Item 2 (Qty: #)
-3. Item 3 (Qty: #)
-Deliverables: E.g. Report, Deployed architecture, other project outcomes etc.
-1. Deliverable 1
-2. Deliverable 2
-3. Deliverable 3
-Professional Accomplishments: E.g. New skills that you developed
-1. Accomplishment 1
-2. Accomplishment 2
-3. Accomplishment 3
+## Project Milestones:
+* Milestone 1 - Initial Hardware Setup
+* Milestone 2 - Environment & Package Setup
+* Milestone 3 - Cloud Sync for Authorized Users
+* Milestone 4 - PIN Entry System
+* Milestone 5 - Facial Recognition Integration
+* Milestone 6 - Access Decision and Control
+* Milestone 7 - Cloud Logging of Access Attempts
+* Milestone 8 - Final Testing and Optimization
+* Milestone 9 - Final Integration and Documentation
+
+## Materials List:
+* Raspberry Pi 4(Qty: 1)
+* 4x4 Keypad (Qty: 1)
+* Official Pi Camera (Qty: 1)
+
+
+## Deliverables:
+* Functional Two-Factor Authentication System
+* Cloud-Integrated Logging and User Sync Module
+* Project Documentation and Source Code
+
+## Professional Accomplishments:
+* Managed to get functionality between keypad and Raspberry Pi
+* Managed to have OpenCV capture facial data, eventually taking a picture.
+* Managed to get the cloud to be successfully integrated, allowing for the pull and push of information.
+* Managed to setup a constant update every hour when the Pi's virtual machine is on.
+* Managed to compare live photo to an old one within the cloud database.
