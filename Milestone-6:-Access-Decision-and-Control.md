@@ -2,10 +2,8 @@ With both PIN and facial verification systems in place, the next milestone focus
 
 Upon validation, it logs the request/attempt into the cloud and sends a message- access granted or access denied.
 
-` if not user:`
-        `print("Access denied: PIN not recognized")`
-        `log_access(None, pin, False)`
-        `return`
+Here we created a script for the logging and message sending:
+https://github.com/degarci8/2025_Cyber_Systems_Components/blob/5d18385e22b63b67451e80d28b7abd183d585f64/access_logger.py
 
 User Story:
 As an employee, I want the system to unlock the door when my credentials are valid so that I can enter the secured area easily and securely.
