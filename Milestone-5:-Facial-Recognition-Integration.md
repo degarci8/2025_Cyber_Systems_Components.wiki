@@ -2,21 +2,8 @@ Building on the PIN verification step, the second layer of identity confirmation
 
 This image was then processed and compared to stored facial data or image embeddings corresponding to the entered PIN. OpenCV and related libraries were used for facial detection and comparison, with a configurable confidence threshold determining the match outcome.
 
-`def take_photo():`
-    `print("Correct code entered. Taking a picture in:")`
-    `for i in range(3, 0, -1):`
-        `print(f"{i}...")`
-        `time.sleep(1)`
-    `timestamp = time.strftime("%Y%m%d-%H%M%S")`
-    `filename = f"/home/raspberrypi/picture_{timestamp}.jpg"`
-    `print("Taking photo...")`
-    `try:`
-        `subprocess.run(["libcamera-still", "-o", filename], check=True)`
-        `print(f"Photo saved to {filename}")`
-    `except subprocess.CalledProcessError:`
-        `print("Failed to take photo. Is the camera enabled and working?")`
-    `finally:`
-        `cleanup_and_exit()`
+Here we have the facial recognition integration:
+https://github.com/degarci8/2025_Cyber_Systems_Components/blob/5d18385e22b63b67451e80d28b7abd183d585f64/keypad_pictureTEST.py
 
 User Story: 
 As an employee, I want the system to verify my face after entering my PIN so that access is only granted when both my PIN and identity match.
